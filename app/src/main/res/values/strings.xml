@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">Fake SMS</string>
+    <string name="brand_subtitle">ডেমো এসএমএস প্রিভিউ</string>
+    <string name="demo_badge">ডেমো</string>
+    <string name="demo_only_notice">লোকাল সিমুলেটর — কোনো আসল এসএমএস পাঠানো হয় না</string>
+    <string name="demo_banner_short">শুধুমাত্র লোকাল প্রিভিউ</string>
+
+    <!-- Dashboard -->
+    <string name="greeting_title">Fake SMS</string>
+    <string name="greeting_subtitle">আপনার কাস্টম এসএমএস প্রিভিউ তৈরি ও সংরক্ষণ করুন</string>
+    <string name="stat_total_previews">মোট প্রিভিউ</string>
+    <string name="stat_templates">টেমপ্লেট</string>
+    <string name="action_new_message">নতুন মেসেজ</string>
+    <string name="action_new_message_sub">প্রিভিউ তৈরি করুন</string>
+    <string name="action_templates">টেমপ্লেট</string>
+    <string name="action_templates_sub">দ্রুত নমুনা বাছাই</string>
+    <string name="section_recent_messages">সাম্প্রতিক প্রিভিউ</string>
+    <string name="section_templates_title">নমুনা টেমপ্লেট</string>
+    <string name="filter_all">সবগুলো</string>
+    <string name="filter_order">অর্ডার</string>
+    <string name="filter_otp">ওটিপি ডেমো</string>
+    <string name="filter_offer">অফার</string>
+    <string name="filter_alert">নোটিশ</string>
+    <string name="empty_title">কোনো ডেমো মেসেজ নেই</string>
+    <string name="empty_subtitle">নতুন মেসেজ বাটনে ট্যাপ করে আপনার প্রথম এসএমএস প্রিভিউ তৈরি করুন</string>
+    <string name="search_placeholder">নাম বা নম্বর দিয়ে খুঁজুন...</string>
+    <string name="clear_search">মুছে ফেলুন</string>
+    <string name="action_open_preview">প্রিভিউ</string>
+    <string name="action_delete">ডিলিট</string>
+    <string name="action_edit">এডিট</string>
+    <string name="action_copy">কপি</string>
+    <string name="action_share">শেয়ার</string>
+    <string name="toast_copied">বার্তা কপি করা হয়েছে</string>
+    <string name="toast_deleted">প্রিভিউ মুছে ফেলা হয়েছে</string>
+    <string name="toast_saved">ডেমো প্রিভিউ সংরক্ষিত হয়েছে</string>
+
+    <!-- Compose Modal (Matching Reference Screenshot) -->
+    <string name="modal_send_title">মেসেজ পাঠান</string>
+    <string name="modal_edit_title">মেসেজ এডিট করুন</string>
+    <string name="label_recipient_phone">প্রাপকের ফোন নম্বর</string>
+    <string name="placeholder_recipient_phone">017XXXXXXXX</string>
+    <string name="label_company_name">কোম্পানির নাম</string>
+    <string name="placeholder_company_name">যেমন: MyCompany</string>
+    <string name="label_write_message">মেসেজ লিখুন</string>
+    <string name="placeholder_write_message">আপনার বার্তা...</string>
+    <string name="label_category">ক্যাটাগরি</string>
+    <string name="btn_submit">সাবমিট করুন</string>
+    <string name="btn_update">আপডেট করুন</string>
+    <string name="error_phone_required">প্রাপকের ফোন নম্বর লিখুন</string>
+    <string name="error_phone_invalid">সঠিক ফোন নম্বর দিন (কমপক্ষে ৮ সংখ্যা)</string>
+    <string name="error_company_required">কোম্পানির নাম লিখুন</string>
+    <string name="error_message_required">মেসেজ লিখুন</string>
+
+    <!-- Floating Help Pill (Matching Reference Screenshot) -->
+    <string name="help_pill_title">হেল্প লাইন</string>
+    <string name="help_pill_subtitle">সরাসরি কথা বলুন</string>
+
+    <!-- Help Sheet -->
+    <string name="help_sheet_title">হেল্প লাইন ও গাইড</string>
+    <string name="help_sheet_subtitle">Fake SMS ব্যবহারের নিয়মাবলি ও নিরাপত্তা তথ্য</string>
+    <string name="help_online_badge">অফলাইনে প্রস্তুত</string>
+    <string name="help_safe_title">নিরাপদ লোকাল সিমুলেটর</string>
+    <string name="help_safe_desc">এই অ্যাপটি শুধুমাত্র ডিজাইন, ডেমো বা উপস্থাপনার জন্য লোকাল স্ক্রিনে এসএমএস প্রিভিউ দেখায়। কোনো আসল এসএমএস নেটওয়ার্কে পাঠানো হয় না এবং কোনো এসএমএস পারমিশন চাওয়া হয় না।</string>
+    <string name="help_try_sample">একটি নমুনা তৈরি করুন</string>
+    <string name="help_faq_1_q">আসল নম্বরে কি মেসেজ যাবে?</string>
+    <string name="help_faq_1_a">না। এটি শুধুমাত্র আপনার ফোনের ভেতরে ডেমো প্রিভিউ ও নোটিফিকেশন অ্যানিমেশন তৈরি করে।</string>
+    <string name="help_faq_2_q">আমার তৈরি প্রিভিউ কোথায় সেভ হয়?</string>
+    <string name="help_faq_2_a">সব তথ্য সম্পূর্ণ আপনার ডিভাইসেই নিরাপদে সংরক্ষিত থাকে।</string>
+    <string name="help_faq_3_q">প্রিভিউ কি অন্যের সাথে শেয়ার করা যাবে?</string>
+    <string name="help_faq_3_a">হ্যাঁ, প্রিভিউ স্ক্রিন থেকে কপি অথবা শেয়ার বাটনে চাপ দিয়ে টেক্সট হিসেবে পাঠাতে পারবেন।</string>
+
+    <!-- Preview Screen -->
+    <string name="preview_header_demo">ডেমো থ্রেড</string>
+    <string name="preview_sim_notification">নোটিফিকেশন দেখুন</string>
+    <string name="preview_toggle_dark">ডার্ক প্রিভিউ</string>
+    <string name="preview_toggle_light">লাইট প্রিভিউ</string>
+    <string name="preview_notification_now">এখনই • ডেমো</string>
+    <string name="preview_recipient_prefix">প্রাপক:</string>
+    <string name="preview_local_note">এই কথোপকথনটি একটি লোকাল ডেমো প্রিভিউ।</string>
+    <string name="preview_back_cd">ফিরে যান</string>
+    <string name="preview_close_cd">বন্ধ করুন</string>
+    <string name="delete_confirm_title">প্রিভিউ মুছে ফেলবেন?</string>
+    <string name="delete_confirm_body">এই ডেমো মেসেজটি তালিকা থেকে স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="btn_cancel">বাতিল</string>
+    <string name="btn_confirm_delete">মুছে ফেলুন</string>
+    <string name="share_chooser_title">ডেমো মেসেজ শেয়ার করুন</string>
+
+    <!-- Local On-Device System Notification -->
+    <string name="notif_channel_name">ডেমো এসএমএস নোটিফিকেশন</string>
+    <string name="notif_channel_desc">শুধুমাত্র এই ফোনে লোকাল ডেমো এসএমএস প্রিভিউ দেখানোর জন্য</string>
+    <string name="notif_demo_subtext">ডেমো প্রিভিউ</string>
+    <string name="label_notification_delay">এই ফোনে নোটিফিকেশন সময়</string>
+    <string name="delay_now">এখনই</string>
+    <string name="delay_5s">৫ সে.</string>
+    <string name="delay_15s">১৫ সে.</string>
+    <string name="delay_30s">৩০ সে.</string>
+    <string name="toast_notif_scheduled">এই ফোনে %1$d সেকেন্ড পরে ডেমো নোটিফিকেশন আসবে</string>
+    <string name="toast_notif_sent">এই ফোনে ডেমো নোটিফিকেশন পাঠানো হয়েছে</string>
+    <string name="toast_notif_permission_denied">নোটিফিকেশন অনুমতি বন্ধ আছে — অ্যাপের ভেতরেই প্রিভিউ দেখাচ্ছে</string>
+    <string name="help_faq_4_q">এই ফোনে কি আসল পপ-আপ নোটিফিকেশন আসবে?</string>
+    <string name="help_faq_4_a">হ্যাঁ! নোটিফিকেশন অনুমতি দিলে এই অ্যাপটি যে ফোনে ইন্সটল আছে, সেই ফোনের নোটিফিকেশন বারেই নির্ধারিত সময়ে ডেমো নোটিফিকেশন আসবে (অন্য কারও ফোনে যাবে না)।</string>
+</resources>

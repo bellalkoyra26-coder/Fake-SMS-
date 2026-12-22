@@ -1,0 +1,6 @@
+{
+  "name": "Fake SMS",
+  "description": "স্থানীয় ডেমো এসএমএস প্রিভিউ ও সিমুলেটর অ্যাপ — বাংলা ডিজাইন ও সহজ টেমপ্লেট সহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
